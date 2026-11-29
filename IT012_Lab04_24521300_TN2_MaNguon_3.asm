@@ -1,5 +1,5 @@
-# Lê T?n Phát - 24521300 - Ch??ng trình ki?m tra ?i?u ki?n.
-# Ma nguon 3 – if / else
+# LÃª T?n PhÃ¡t - 24521300 - Ch??ng trÃ¬nh ki?m tra ?i?u ki?n.
+# Ma nguon 3 â€“ if / else
 .text
 .globl main
 main:
@@ -11,7 +11,7 @@ main:
   add  $s4, $s2, $s3    # f = g + h
   j    Exit
 Else:
-  sub  $s4, $s2, $s3    # f = g – h
+  sub  $s4, $s2, $s3    # f = g â€“ h
 Exit:
   li   $v0, 10
   syscall
