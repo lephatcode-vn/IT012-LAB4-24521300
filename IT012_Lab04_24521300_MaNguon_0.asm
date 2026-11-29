@@ -1,5 +1,5 @@
-# Lê T?n Phát - 24521300 - Ki?m tra ch?c n?ng.
-# Ma nguon 0 – kiem tra nhanh
+# LÃª T?n PhÃ¡t - 24521300 - Ki?m tra ch?c n?ng.
+# Ma nguon 0 â€“ kiem tra nhanh
 .data
 arr: .word 7, 5, 12
 msg: .asciiz "Phan tu arr[2] = "
