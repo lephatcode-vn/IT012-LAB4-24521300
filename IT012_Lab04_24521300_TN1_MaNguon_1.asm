@@ -1,4 +1,4 @@
-# Lê T?n Phát - 24521300 - Khai báo m?ng.
+# Lê Tấn Phát - 24521300 - Khai báo mảng.
 # Ma nguon 1 – mang trong bo nho
 .data
 reading: .word 1000, 1095, 1205, 1345, 1510, 1715, 1955
