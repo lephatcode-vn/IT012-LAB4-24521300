@@ -1,5 +1,5 @@
-# L� T?n Ph�t - 24521300 - Ch??ng tr�nh d�ng v�ng l?p ?? in ra c�c gi� tr? c?a m?ng.
-# Ma nguon 6 � duyet va in mang reading
+# Lê Tấn Phát - 24521300 - Chương trình dùng vòng lập để in ra các giá trị của mảng.
+# Ma nguon 6 – duyet va in mang reading
 .data
 nl:      .asciiz "\n"
 reading: .word 1000, 1095, 1205, 1345, 1510, 1715, 1955
