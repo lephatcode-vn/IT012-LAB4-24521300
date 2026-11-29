@@ -1,5 +1,5 @@
-# Lê T?n Phát - 24521300 - L?nh gi?.
-# Ma nguon 4 – gia lenh nhanh
+# LÃª T?n PhÃ¡t - 24521300 - L?nh gi?.
+# Ma nguon 4 â€“ gia lenh nhanh
 .text
 .globl main
 main:
