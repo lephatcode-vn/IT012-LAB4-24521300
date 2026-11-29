@@ -1,5 +1,5 @@
-# Lê T?n Phát - 24521300 - Ch??ng trình tính ?i?n n?ng tiêu th? t?ng tháng.
-# Ma nguon 7 – data
+# LÃª T?n PhÃ¡t - 24521300 - ChÆ°Æ¡ng trÃ¬nh tÃ­nh Ä‘iá»‡n nÄƒng tiÃªu thá»¥ tá»«ng thÃ¡ng.
+# Ma nguon 7 â€“ data
 .data
 m1:      .asciiz "Thang "
 m2:      .asciiz ": "
@@ -12,7 +12,7 @@ reading: .word 1000, 1095, 1205, 1345, 1510, 1715, 1955
          .word 2210, 2440, 2625, 2775, 2895, 2995
 usage:   .space 48
 
-# Ma nguon 8 – dien nang tung thang
+# Ma nguon 8 â€“ dien nang tung thang
 .text
 .globl main
 main:
