@@ -1,4 +1,4 @@
-# Lê T?n Phát - 24521300 - Chương trình tính điện năng tiêu thụ từng tháng.
+# Lê Tấn Phát - 24521300 - Chương trình tính điện năng tiêu thụ từng tháng.
 # Ma nguon 7 – data
 .data
 m1:      .asciiz "Thang "
