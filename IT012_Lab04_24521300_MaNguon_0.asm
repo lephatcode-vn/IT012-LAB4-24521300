@@ -1,4 +1,4 @@
-# Lê T?n Phát - 24521300 - Ki?m tra ch?c n?ng.
+# Lê Tấn Phát - 24521300 - Kiểm tra chức năng.
 # Ma nguon 0 – kiem tra nhanh
 .data
 arr: .word 7, 5, 12
