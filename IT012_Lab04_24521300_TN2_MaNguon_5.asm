@@ -1,5 +1,5 @@
-# L� T?n Ph�t - 24521300 - Ch??ng tr�nh ph�n b?c ?i?n n?ng.
-# Ma nguon 5 � phan bac dien nang
+# Lê Tấn Phát - 24521300 - Chương trình phân bậc điện năng.
+# Ma nguon 5 – phan bac dien nang
 .data
 prompt: .asciiz "Nhap dien nang (kWh): "
 msg:    .asciiz "Bac: "
@@ -34,7 +34,7 @@ Bac3:
   j    InKetQua
 Bac4:
   addi $s1, $zero, 4
-  # >>> in �Bac: �, roi $s1, roi xuong dong
+  # >>> in “Bac: “, roi $s1, roi xuong dong
 InKetQua:
   li   $v0, 4
   la   $a0, msg
