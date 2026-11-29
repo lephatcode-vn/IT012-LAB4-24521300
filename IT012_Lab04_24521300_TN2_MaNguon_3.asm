@@ -1,4 +1,4 @@
-# Lê T?n Phát - 24521300 - Ch??ng trình ki?m tra ?i?u ki?n.
+# Lê Tấn Phát - 24521300 - Chương trình kiểm tra điều kiện.
 # Ma nguon 3 – if / else
 .text
 .globl main
