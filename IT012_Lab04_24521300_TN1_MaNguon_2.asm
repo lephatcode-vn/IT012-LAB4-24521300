@@ -1,5 +1,5 @@
-# Lê T?n Phát - 24521300 - Tính ?i?n n?ng tháng.
-# Ma nguon 2 – doc reading, ghi usage
+# LÃª T?n PhÃ¡t - 24521300 - TÃ­nh ?i?n n?ng thÃ¡ng.
+# Ma nguon 2 â€“ doc reading, ghi usage
 .data
 reading: .word 1000, 1095, 1205, 1345, 1510, 1715, 1955
          .word 2210, 2440, 2625, 2775, 2895, 2995
