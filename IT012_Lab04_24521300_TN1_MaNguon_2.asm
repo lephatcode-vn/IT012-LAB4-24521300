@@ -1,4 +1,4 @@
-# Lê T?n Phát - 24521300 - Tính ?i?n n?ng tháng.
+# Lê Tấn Phát - 24521300 - Tính điện năng tháng.
 # Ma nguon 2 – doc reading, ghi usage
 .data
 reading: .word 1000, 1095, 1205, 1345, 1510, 1715, 1955
