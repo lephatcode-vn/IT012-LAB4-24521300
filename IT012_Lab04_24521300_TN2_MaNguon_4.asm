@@ -1,4 +1,4 @@
-# Lê T?n Phát - 24521300 - L?nh gi?.
+# Lê Tấn Phát - 24521300 - Lệnh giả.
 # Ma nguon 4 – gia lenh nhanh
 .text
 .globl main
